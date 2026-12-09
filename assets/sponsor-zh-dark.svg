@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="56" viewBox="0 0 300 56" role="img" aria-label="赞助 EYVERCN">
+<rect width="300" height="56" fill="#FFFFFF"/>
+<rect x="0.5" y="0.5" width="299" height="55" fill="none" stroke="#E2E2E6"/>
+<rect width="4" height="56" fill="#FF2400"/>
+<g transform="translate(26 23) scale(1.1)"><path d="M0 3.2C0 1.4 1.4 0 3.1 0c1 0 1.9.5 2.4 1.3C6 .5 6.9 0 7.9 0 9.6 0 11 1.4 11 3.2c0 3.1-5.5 6.8-5.5 6.8S0 6.3 0 3.2z" fill="#FF2400"/></g>
+<line x1="56" y1="16" x2="56" y2="40" stroke="#E2E2E6"/>
+<text x="74" y="29" dominant-baseline="middle" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',ui-monospace,monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#111113">赞助</text>
+<text x="278" y="29" text-anchor="end" dominant-baseline="middle" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',ui-monospace,monospace" font-size="10" letter-spacing="2" fill="#6E6E73">EYVERCN ↗</text>
+</svg>
