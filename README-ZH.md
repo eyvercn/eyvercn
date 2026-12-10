@@ -19,7 +19,8 @@
 <p align="center"><samp>
 <b>项目:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（精选作品，发布于&nbsp;GITHUB）</b><br><br>
 <b><a href="https://eyver.my/">WEB&nbsp;00:&nbsp;作品集</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(EYVER.MY,&nbsp;HTML,&nbsp;CSS,&nbsp;JS)</b><br><br>
-<b><a href="https://github.com/eyvercn/YouTube2MD">EXT&nbsp;01:&nbsp;YOUTUBE2MD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（CHROME&nbsp;扩展，为&nbsp;RAG&nbsp;生成&nbsp;MARKDOWN）</b>
+<b><a href="https://github.com/eyvercn/YouTube2MD">EXT&nbsp;01:&nbsp;YOUTUBE2MD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（CHROME&nbsp;扩展，为&nbsp;RAG&nbsp;生成&nbsp;MARKDOWN）</b><br><br>
+<b><a href="https://eyver.my/monad">APP&nbsp;02:&nbsp;MONAD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（面向教练与现场比赛的&nbsp;PWA）</b>
 </samp></p>
 
 <br>
